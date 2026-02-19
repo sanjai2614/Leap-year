@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Leap Year</title>
+</head>
+
+<body>
+
+
+    <script>
+        let year = +prompt(`Leap Year Check
+Enter the year:`)
+
+        if (year % 4 === 0) {
+            if (year % 100 === 0) {
+                if (year % 400 === 0) {
+                    alert("🎉 This is Leap Year: " + year)
+                }else{
+                    alert("❌ Not a Leap Year: " + year)
+                }
+            } else {
+                alert("🎉 This is Leap Year: " + year)
+            }
+        } else {
+            alert("❌ Not a Leap Year: " + year)
+        }
+        
+    </script>
+</body>
+
+</html>
